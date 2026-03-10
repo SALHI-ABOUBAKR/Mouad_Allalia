@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fahed Portfolio | Graphic Designer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="bg-glow"></div>
+
+    <!-- الهيدر العائم -->
+    <header>
+        <nav>
+            <div class="logo">Mr. Mouad</div>
+            <ul class="nav-links">
+                <div class="nav-links-bg"></div>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- القسم الأول: Hero -->
+    <section id="home" class="section hero-section">
+        <div class="hero-content">
+            <p class="hero-greeting">HELLO THERE!</p>
+            <h1 class="hero-title">I'm <span class="highlight">Mouad Allalia</span></h1>
+            <p class="hero-subtitle">Welcome to my portfolio. I am a Graphic Designer and Content Creator.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn-white">
+                    <i class="fas fa-pencil-alt"></i> View My Work
+                </a>
+                <a href="#contact" class="btn-outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- القسم الثاني: About -->
+    <section id="about" class="section about-section">
+        <div class="about-container">
+            <div class="about-text">
+                <h2 class="vertical-title">WHO AM I?</h2>
+                <p class="about-description">I am a passionate graphic designer and content creator with over 5 years of experience in the creative industry. I specialize in building visual identities and creating professional social media designs that captivate audiences.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number">+5</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">+50</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">+100</span>
+                        <span class="stat-label">Projects Done</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <div class="image-frame">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="glow-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- القسم الثالث: Skills -->
+    <section id="skills" class="section skills-section">
+        <h2 class="section-title">MY SKILLS</h2>
+        <div class="skills-grid">
+            
+            <!-- Blender -->
+            <div class="skill-item" data-color="#E87D0D">
+                <div class="skill-progress">
+                    <svg class="progress-ring" viewBox="0 0 120 120">
+                        <circle class="progress-ring-bg" cx="60" cy="60" r="52"/>
+                        <circle class="progress-ring-fill" cx="60" cy="60" r="52" style="--percent: 10; --color: #E87D0D"/>
+                    </svg>
+                    <div class="skill-image">
+                        <img src="images/logo/Blender.png" alt="Blender" loading="lazy">
+                    </div>
+                </div>
+                <span class="skill-name">Blender</span>
+                <span class="skill-percent">10%</span>
+            </div>
+            
+            <!-- Photoshop -->
+            <div class="skill-item" data-color="#31A8FF">
+                <div class="skill-progress">
+                    <svg class="progress-ring" viewBox="0 0 120 120">
+                        <circle class="progress-ring-bg" cx="60" cy="60" r="52"/>
+                        <circle class="progress-ring-fill" cx="60" cy="60" r="52" style="--percent: 90; --color: #31A8FF"/>
+                    </svg>
+                    <div class="skill-image">
+                        <img src="images/logo/Photoshop.png" alt="Photoshop" loading="lazy">
+                    </div>
+                </div>
+                <span class="skill-name">Photoshop</span>
+                <span class="skill-percent">90%</span>
+            </div>
+            
+            <!-- Illustrator -->
+            <div class="skill-item" data-color="#FF9A00">
+                <div class="skill-progress">
+                    <svg class="progress-ring" viewBox="0 0 120 120">
+                        <circle class="progress-ring-bg" cx="60" cy="60" r="52"/>
+                        <circle class="progress-ring-fill" cx="60" cy="60" r="52" style="--percent: 88; --color: #FF9A00"/>
+                    </svg>
+                    <div class="skill-image">
+                        <img src="images/logo/Ai.png" alt="Illustrator" loading="lazy">
+                    </div>
+                </div>
+                <span class="skill-name">Illustrator</span>
+                <span class="skill-percent">88%</span>
+            </div>
+            
+            <!-- Premiere Pro -->
+            <div class="skill-item" data-color="#9999FF">
+                <div class="skill-progress">
+                    <svg class="progress-ring" viewBox="0 0 120 120">
+                        <circle class="progress-ring-bg" cx="60" cy="60" r="52"/>
+                        <circle class="progress-ring-fill" cx="60" cy="60" r="52" style="--percent: 85; --color: #9999FF"/>
+                    </svg>
+                    <div class="skill-image">
+                        <img src="images/logo/Premium_Pro.png" alt="Premiere Pro" loading="lazy">
+                    </div>
+                </div>
+                <span class="skill-name">Premiere</span>
+                <span class="skill-percent">85%</span>
+            </div>
+            
+            <!-- After Effects -->
+            <div class="skill-item" data-color="#9999FF">
+                <div class="skill-progress">
+                    <svg class="progress-ring" viewBox="0 0 120 120">
+                        <circle class="progress-ring-bg" cx="60" cy="60" r="52"/>
+                        <circle class="progress-ring-fill" cx="60" cy="60" r="52" style="--percent: 80; --color: #9999FF"/>
+                    </svg>
+                    <div class="skill-image">
+                        <img src="images/logo/Adobe_After_Effects.png" alt="After Effects" loading="lazy">
+                    </div>
+                </div>
+                <span class="skill-name">After Effects</span>
+                <span class="skill-percent">80%</span>
+            </div>
+            
+            <!-- DaVinci Resolve -->
+            <div class="skill-item" data-color="#FF6B35">
+                <div class="skill-progress">
+                    <svg class="progress-ring" viewBox="0 0 120 120">
+                        <circle class="progress-ring-bg" cx="60" cy="60" r="52"/>
+                        <circle class="progress-ring-fill" cx="60" cy="60" r="52" style="--percent: 75; --color: #FF6B35"/>
+                    </svg>
+                    <div class="skill-image">
+                        <img src="images/logo/Da_vinci_resolve.png" alt="DaVinci Resolve" loading="lazy">
+                    </div>
+                </div>
+                <span class="skill-name">DaVinci</span>
+                <span class="skill-percent">75%</span>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- القسم الرابع: Projects -->
+    <section id="projects" class="section projects-section">
+        <h2 class="section-title">MY WORK</h2>
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="social">Social Media</button>
+            <button class="filter-btn" data-filter="logo">Logo</button>
+            <button class="filter-btn" data-filter="brand">Branding</button>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card social">
+                <div class="p-img">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <div class="p-overlay">
+                    <span>Social Media Design</span>
+                </div>
+            </div>
+            <div class="project-card logo">
+                <div class="p-img">
+                    <i class="fas fa-cube"></i>
+                </div>
+                <div class="p-overlay">
+                    <span>Logo Design</span>
+                </div>
+            </div>
+            <div class="project-card social">
+                <div class="p-img">
+                    <i class="fab fa-facebook"></i>
+                </div>
+                <div class="p-overlay">
+                    <span>Social Media Design</span>
+                </div>
+            </div>
+            <div class="project-card brand">
+                <div class="p-img">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <div class="p-overlay">
+                    <span>Brand Identity</span>
+                </div>
+            </div>
+            <div class="project-card logo">
+                <div class="p-img">
+                    <i class="fas fa-shapes"></i>
+                </div>
+                <div class="p-overlay">
+                    <span>Logo Design</span>
+                </div>
+            </div>
+            <div class="project-card brand">
+                <div class="p-img">
+                    <i class="fas fa-vector-square"></i>
+                </div>
+                <div class="p-overlay">
+                    <span>Brand Identity</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- القسم الخامس: Contact + Footer -->
+    <section id="contact" class="section contact-section">
+        <div class="contact-container">
+            <h2 class="contact-title">WANT TO WORK <span class="highlight">TOGETHER?</span></h2>
+            <button class="btn-glow">
+                <i class="fas fa-paper-plane"></i> SEND A MESSAGE
+            </button>
+            
+            <!-- Footer Content inside Contact Section -->
+            <div class="footer-integrated">
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <p class="footer-email">Test@email.com</p>
+                <p class="footer-copyright">© 2026 Designed & Built by X_SALHI</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
